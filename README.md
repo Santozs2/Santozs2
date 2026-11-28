@@ -34,7 +34,7 @@
 > — e aprendo o que for preciso para resolvê-los.
 
 Comecei com HTML em 2025. Um ano depois, tinha um TCC **em produção no Azure com mais de 200 testes**
-e um **agente de IA** que lê PDFs e monta orçamentos sozinho. Nada disso estava no meu currículo
+e um sistema de devoluções publicado na Vercel. Nada disso estava no meu currículo
 quando comecei — **cada projeto foi uma desculpa para aprender algo que eu ainda não sabia.**
 
 <table>
@@ -106,24 +106,6 @@ flowchart LR
 </details>
 
 <details open>
-<summary><b>🤖 Digimax — aprendendo a trabalhar com IA (e a não confiar cegamente nela)</b></summary>
-
-**O que é:** atendimento de WhatsApp com IA para uma gráfica. O cliente manda o PDF, recebe orçamento e faz o pedido;
-a loja acompanha tudo numa fila de impressão.
-
-| 🧩 O desafio | 📚 O que eu aprendi |
-|---|---|
-| Fazer a IA executar ações reais | **Agentes com Claude e *tool use*** |
-| A IA pode "inventar" um preço | Regra de ouro: **a IA conversa, o servidor calcula** — todo valor é recalculado no back-end |
-| Entradas imprevisíveis do modelo | Validação de dados com **Zod** |
-| Contar páginas e gerar currículo | Manipular PDFs com **pdf-lib** |
-| IA custa dinheiro | Medir o **custo por conversa** e usar menu fixo onde a IA não é necessária |
-
-`Node.js` `TypeScript` `Express` `Claude API` `Zod` · [📂 repositório](https://github.com/Santozs2/digimax-chatbot)
-
-</details>
-
-<details open>
 <summary><b>📦 ReturnOps — aprendendo a pensar como produto</b></summary>
 
 **O que é:** controle de devoluções de marketplaces, focado em recuperar dinheiro em disputas antes do prazo.
@@ -173,7 +155,7 @@ Cada um desses foi um degrau: do primeiro CRUD até autenticação, relacionamen
 | Projeto | 📚 O que eu aprendi |
 |---|---|
 | [⚡ Pokémon Sprint](https://github.com/Santozs2/pokemon-sprint) | **Orientação a Objetos** na prática: classes por tipo, herança e sistema de batalha |
-| [💬 Simulador de Chatbot](https://github.com/Santozs2/chatbotteste) | Meu primeiro bot: **sessões por usuário** e **API REST** com Express — o embrião do Digimax |
+| [💬 Simulador de Chatbot](https://github.com/Santozs2/chatbotteste) | Meu primeiro bot: **sessões por usuário** e **API REST** com Express |
 | [💼 Portfólio](https://github.com/Santozs2/portfolio) | **Animações por rolagem** com GSAP e um **modelo 3D** no navegador |
 
 </details>
@@ -218,7 +200,6 @@ timeline
          : APIs REST, JWT e integrações
          : React, TypeScript e Node.js
          : TCC EducMatch no ar com +200 testes
-         : Primeiro agente de IA com Claude
     2027 : Engenharia de Software
          : Docker e Kubernetes
          : Engenharia de Dados
@@ -229,13 +210,12 @@ timeline
 ## 🎯 Estou aprendendo agora
 
 - [x] Colocar um sistema em produção com CI/CD
-- [x] Construir um agente de IA com *tool use*
 - [x] Modelar banco relacional com triggers e transações
 - [ ] **Repositórios desacoplados**, abstraindo o banco de dados
 - [ ] **Testes unitários com mocks** em todos os projetos
 - [ ] **Docker** para ambientes reprodutíveis
 - [ ] **Kubernetes, microsserviços** e telemetria
-- [ ] **MCP** e agentes mais autônomos
+- [ ] **Agentes de IA**, *tool use* e MCP
 - [ ] **Engenharia de Dados**: modelagem e processamento
 
 > 🎯 **Meta 2026–2027:** parar de pensar em tecnologias isoladas e aprender **engenharia de software** —
@@ -249,10 +229,9 @@ timeline
 |:-:|---|---|
 | 1 | **Erro é aula grátis.** Ler o stack trace ensina mais que muito vídeo. | Em todos os projetos 😅 |
 | 2 | **Teste é o que deixa você mudar sem medo.** | EducMatch |
-| 3 | **IA é ferramenta, não oráculo.** Quem decide o que importa é o código. | Digimax |
-| 4 | **Antes de codar, escute quem vai usar.** | SIPAE |
-| 5 | **Pronto é quando está no ar,** não quando roda na minha máquina. | EducMatch e ReturnOps |
-| 6 | **Projeto pequeno também ensina.** Todo grande sistema começou num CRUD. | Trilha Django |
+| 3 | **Antes de codar, escute quem vai usar.** | SIPAE |
+| 4 | **Pronto é quando está no ar,** não quando roda na minha máquina. | EducMatch e ReturnOps |
+| 5 | **Projeto pequeno também ensina.** Todo grande sistema começou num CRUD. | Trilha Django |
 
 ---
 
