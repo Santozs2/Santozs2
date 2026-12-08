@@ -265,7 +265,7 @@ Se você sabe algo que eu não sei — **melhor ainda.** Me chama! 🌱
 
 [![Portfólio](https://img.shields.io/badge/nogueiraweb.vercel.app-10b981?style=for-the-badge&logo=vercel&logoColor=022c22)](https://nogueiraweb.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-10b981?style=for-the-badge&logo=linkedin&logoColor=022c22)](https://www.linkedin.com/in/luis-antonio-dos-santos-nogueira-52980634b/)
-[![E-mail](https://img.shields.io/badge/sn.luisantonio24@gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=022c22)](mailto:luis.senaie@gmail.com)
+[![E-mail](https://img.shields.io/badge/sn.luisantonio24@gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=022c22)](mailto:sn.luisantonio24@gmail.com)
 
 <br/>
 
